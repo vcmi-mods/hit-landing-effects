@@ -1,568 +1,568 @@
 {
-  "core:airElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst29"
-        }
-      }
-    }
-  },
-  "core:angel": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst03"
-        }
-      }
-    }
-  },
-  "core:archDevil": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst14",
-          "meleeSound": "FAERATTK"
-        }
-      }
-    }
-  },
-  "core:archMage": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst08",
-          "rangedSound": "NOSFSHOT"
-        }
-      }
-    }
-  },
-  "core:archangel": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst04",
-          "meleeSound": "PHOEMOVE"
-        }
-      }
-    }
-  },
-  "core:arrowTower": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "siegeTower": true
-        }
-      }
-    }
-  },
-  "core:beholder": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst18",
-          "rangedAnimation": "hle/burst19"
-        }
-      }
-    }
-  },
-  "core:cerberus": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst54"
-        }
-      }
-    }
-  },
-  "core:crystalDragon": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst35"
-        }
-      }
-    }
-  },
-  "core:cyclop": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst22",
-          "rangedSound": "WALLMISS"
-        }
-      }
-    }
-  },
-  "core:cyclopKing": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst22",
-          "rangedSound": "WALLMISS"
-        }
-      }
-    }
-  },
-  "core:fireDragonFly": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst24"
-        }
-      }
-    }
-  },
-  "core:efreet": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst13"
-        }
-      }
-    }
-  },
-  "core:efreetSultan": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst13"
-        }
-      }
-    }
-  },
-  "core:enchanter": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "C20SPX",
-          "rangedSound": "MAGICBLT"
-        }
-      }
-    }
-  },
-  "core:energyElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst34"
-        }
-      }
-    }
-  },
-  "core:evilEye": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst20",
-          "meleeAnimation": "hle/burst18"
-        }
-      }
-    }
-  },
-  "core:fireElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst33"
-        }
-      }
-    }
-  },
-  "core:genie": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst09"
-        }
-      }
-    }
-  },
-  "core:ghostDragon": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst16"
-        }
-      }
-    }
-  },
-  "core:giant": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst10",
-          "meleeSound": "GOGFLAME"
-        }
-      }
-    }
-  },
-  "core:gog": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst12",
-          "rangedSound": "PHOEKILL"
-        }
-      }
-    }
-  },
-  "core:gorgon": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst25"
-        }
-      }
-    }
-  },
-  "core:hellHound": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst54"
-        }
-      }
-    }
-  },
-  "core:iceElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst32",
-          "rangedSound": "BMTHKILL"
-        }
-      }
-    }
-  },
-  "core:mage": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst07"
-        }
-      }
-    }
-  },
-  "core:magicElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst56"
-        }
-      }
-    }
-  },
-  "core:masterGenie": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst09"
-        }
-      }
-    }
-  },
-  "core:mightyGorgon": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst26"
-        }
-      }
-    }
-  },
-  "core:monk": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst01",
-          "rangedAnimation": "hle/burst02",
-          "rangedSound": "MONKATTK"
-        }
-      }
-    }
-  },
-  "core:mummy": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst53",
-          "meleeSound": "CHYDDFND"
-        }
-      }
-    }
-  },
-  "core:pixie": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst27"
-        }
-      }
-    }
-  },
-  "core:psychicElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst55"
-        }
-      }
-    }
-  },
-  "core:sprite": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst28"
-        }
-      }
-    }
-  },
-  "core:stormElemental": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst30",
-          "meleeSound": "AELMATTK",
-          "rangedAnimation": "hle/burst31"
-        }
-      }
-    }
-  },
-  "core:thunderbird": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst21",
-          "meleeSound": "CALFSHOT"
-        }
-      }
-    }
-  },
-  "core:titan": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst10",
-          "meleeSound": "GOGFLAME",
-          "rangedAnimation": "hle/burst11"
-        }
-      }
-    }
-  },
-  "core:unicorn": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst05"
-        }
-      }
-    }
-  },
-  "core:warUnicorn": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst06"
-        }
-      }
-    }
-  },
-  "core:wight": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst15"
-        }
-      }
-    }
-  },
-  "core:wraith": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst15"
-        }
-      }
-    }
-  },
-  "core:zealot": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst02",
-          "meleeAnimation": "hle/burst01"
-        }
-      }
-    }
-  }
+	"core:airElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst29"
+				}
+			}
+		}
+	},
+	"core:angel" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst03"
+				}
+			}
+		}
+	},
+	"core:archDevil" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst14",
+					"meleeSound" : "FAERATTK"
+				}
+			}
+		}
+	},
+	"core:archMage" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst08",
+					"rangedSound" : "NOSFSHOT"
+				}
+			}
+		}
+	},
+	"core:archangel" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst04",
+					"meleeSound" : "PHOEMOVE"
+				}
+			}
+		}
+	},
+	"core:arrowTower" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"siegeTower" : true
+				}
+			}
+		}
+	},
+	"core:beholder" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst18",
+					"rangedAnimation" : "hle/burst19"
+				}
+			}
+		}
+	},
+	"core:cerberus" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst54"
+				}
+			}
+		}
+	},
+	"core:crystalDragon" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst35"
+				}
+			}
+		}
+	},
+	"core:cyclop" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst22",
+					"rangedSound" : "WALLMISS"
+				}
+			}
+		}
+	},
+	"core:cyclopKing" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst22",
+					"rangedSound" : "WALLMISS"
+				}
+			}
+		}
+	},
+	"core:fireDragonFly" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst24"
+				}
+			}
+		}
+	},
+	"core:efreet" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst13"
+				}
+			}
+		}
+	},
+	"core:efreetSultan" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst13"
+				}
+			}
+		}
+	},
+	"core:enchanter" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "C20SPX",
+					"rangedSound" : "MAGICBLT"
+				}
+			}
+		}
+	},
+	"core:energyElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst34"
+				}
+			}
+		}
+	},
+	"core:evilEye" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst20",
+					"meleeAnimation" : "hle/burst18"
+				}
+			}
+		}
+	},
+	"core:fireElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst33"
+				}
+			}
+		}
+	},
+	"core:genie" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst09"
+				}
+			}
+		}
+	},
+	"core:ghostDragon" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst16"
+				}
+			}
+		}
+	},
+	"core:giant" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst10",
+					"meleeSound" : "GOGFLAME"
+				}
+			}
+		}
+	},
+	"core:gog" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst12",
+					"rangedSound" : "PHOEKILL"
+				}
+			}
+		}
+	},
+	"core:gorgon" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst25"
+				}
+			}
+		}
+	},
+	"core:hellHound" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst54"
+				}
+			}
+		}
+	},
+	"core:iceElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst32",
+					"rangedSound" : "BMTHKILL"
+				}
+			}
+		}
+	},
+	"core:mage" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst07"
+				}
+			}
+		}
+	},
+	"core:magicElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst56"
+				}
+			}
+		}
+	},
+	"core:masterGenie" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst09"
+				}
+			}
+		}
+	},
+	"core:mightyGorgon" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst26"
+				}
+			}
+		}
+	},
+	"core:monk" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst01",
+					"rangedAnimation" : "hle/burst02",
+					"rangedSound" : "MONKATTK"
+				}
+			}
+		}
+	},
+	"core:mummy" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst53",
+					"meleeSound" : "CHYDDFND"
+				}
+			}
+		}
+	},
+	"core:pixie" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst27"
+				}
+			}
+		}
+	},
+	"core:psychicElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst55"
+				}
+			}
+		}
+	},
+	"core:sprite" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst28"
+				}
+			}
+		}
+	},
+	"core:stormElemental" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst30",
+					"meleeSound" : "AELMATTK",
+					"rangedAnimation" : "hle/burst31"
+				}
+			}
+		}
+	},
+	"core:thunderbird" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst21",
+					"meleeSound" : "CALFSHOT"
+				}
+			}
+		}
+	},
+	"core:titan" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst10",
+					"meleeSound" : "GOGFLAME",
+					"rangedAnimation" : "hle/burst11"
+				}
+			}
+		}
+	},
+	"core:unicorn" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst05"
+				}
+			}
+		}
+	},
+	"core:warUnicorn" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst06"
+				}
+			}
+		}
+	},
+	"core:wight" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst15"
+				}
+			}
+		}
+	},
+	"core:wraith" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst15"
+				}
+			}
+		}
+	},
+	"core:zealot" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst02",
+					"meleeAnimation" : "hle/burst01"
+				}
+			}
+		}
+	}
 }

@@ -1,58 +1,58 @@
 {
-  "wake-of-gods.level8units:supremeArchangel": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst04",
-          "meleeSound": "PHOEMOVE"
-        }
-      }
-    }
-  },
-  "wake-of-gods.level8units:lordOfThunder": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst10",
-          "meleeSound": "GOGFLAME",
-          "rangedAnimation": "hle/burst11"
-        }
-      }
-    }
-  },
-  "wake-of-gods.level8units:hellBaron": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst14",
-          "meleeSound": "FAERATTK"
-        }
-      }
-    }
-  },
-  "wake-of-gods.level8units:ghostBehemoth": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "meleeAnimation": "hle/burst23"
-        }
-      }
-    }
-  }
+	"wake-of-gods.level8units:supremeArchangel" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst04",
+					"meleeSound" : "PHOEMOVE"
+				}
+			}
+		}
+	},
+	"wake-of-gods.level8units:lordOfThunder" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst10",
+					"meleeSound" : "GOGFLAME",
+					"rangedAnimation" : "hle/burst11"
+				}
+			}
+		}
+	},
+	"wake-of-gods.level8units:hellBaron" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst14",
+					"meleeSound" : "FAERATTK"
+				}
+			}
+		}
+	},
+	"wake-of-gods.level8units:ghostBehemoth" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"meleeAnimation" : "hle/burst23"
+				}
+			}
+		}
+	}
 }

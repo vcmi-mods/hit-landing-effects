@@ -1,90 +1,90 @@
 {
-  "wake-of-gods.commanders:hierophant1": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst44",
-          "rangedSound": "GOGFIREB",
-          "meleeAnimation": "hle/burst45"
-        }
-      }
-    }
-  },
-  "wake-of-gods.commanders:succubus1": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst46",
-          "rangedSound": "GODRATTK",
-          "meleeAnimation": "hle/burst47",
-          "meleeSound": "BGORATTK"
-        }
-      }
-    }
-  },
-  "wake-of-gods.commanders:soulEater1": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst48",
-          "rangedSound": "WUNCSHOT"
-        }
-      }
-    }
-  },
-  "wake-of-gods.commanders:brute1": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst49",
-          "rangedSound": "PHOEWNCE"
-        }
-      }
-    }
-  },
-  "wake-of-gods.commanders:shaman1": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst50",
-          "rangedSound": "PHOEKILL"
-        }
-      }
-    }
-  },
-  "wake-of-gods.commanders:astralSpirit1": {
-    "abilities": {
-      "hleLandingEffect": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "hit-landing-effects:hleLandingEffect",
-        "val": 0,
-        "hidden": true,
-        "addInfo": {
-          "rangedAnimation": "hle/burst51",
-          "rangedSound": "GENISHOT",
-          "meleeAnimation": "hle/burst52"
-        }
-      }
-    }
-  }
+	"wake-of-gods.commanders:hierophant1" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst44",
+					"rangedSound" : "GOGFIREB",
+					"meleeAnimation" : "hle/burst45"
+				}
+			}
+		}
+	},
+	"wake-of-gods.commanders:succubus1" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst46",
+					"rangedSound" : "GODRATTK",
+					"meleeAnimation" : "hle/burst47",
+					"meleeSound" : "BGORATTK"
+				}
+			}
+		}
+	},
+	"wake-of-gods.commanders:soulEater1" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst48",
+					"rangedSound" : "WUNCSHOT"
+				}
+			}
+		}
+	},
+	"wake-of-gods.commanders:brute1" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst49",
+					"rangedSound" : "PHOEWNCE"
+				}
+			}
+		}
+	},
+	"wake-of-gods.commanders:shaman1" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst50",
+					"rangedSound" : "PHOEKILL"
+				}
+			}
+		}
+	},
+	"wake-of-gods.commanders:astralSpirit1" : {
+		"abilities" : {
+			"hleLandingEffect" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "hit-landing-effects:hleLandingEffect",
+				"val" : 0,
+				"hidden" : true,
+				"addInfo" : {
+					"rangedAnimation" : "hle/burst51",
+					"rangedSound" : "GENISHOT",
+					"meleeAnimation" : "hle/burst52"
+				}
+			}
+		}
+	}
 }
