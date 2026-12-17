@@ -13,11 +13,6 @@
   "compatibility": {
     "min": "1.8.0"
   },
-  "keepDisabled": true,
-  "conflicts": [
-    "hit-landing-effects-sla-test",
-    "hit-landing-effects-sync-test"
-  ],
   "creatures": [
     "config/hle/creatures.json"
   ],

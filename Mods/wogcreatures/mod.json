@@ -9,7 +9,6 @@
     "Archer"
   ],
   "version": "0.0.8",
-  "keepDisabled": true,
   "depends": [
     "wake-of-gods.creatures"
   ],
