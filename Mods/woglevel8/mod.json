@@ -1,0 +1,19 @@
+{
+  "name": "WoG - Level 8 creatures",
+  "description": "Adds cosmetic hit animations and sounds to selected WoG level 8 creatures.",
+  "modType": "Compatibility",
+  "author": [
+    "JackSlater",
+    "raistlin9963",
+    "Dalion",
+    "Archer"
+  ],
+  "version": "0.0.8",
+  "keepDisabled": true,
+  "depends": [
+    "wake-of-gods.level8units"
+  ],
+  "creatures": [
+    "config/hle/woglevel8.json"
+  ]
+}

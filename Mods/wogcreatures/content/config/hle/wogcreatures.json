@@ -1,0 +1,100 @@
+{
+  "wake-of-gods.creatures:ghost": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "meleeAnimation": "hle/burst36"
+        }
+      }
+    }
+  },
+  "wake-of-gods.creatures:warZealot": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "rangedAnimation": "hle/burst37",
+          "rangedSound": "FIREBALL",
+          "meleeAnimation": "hle/burst01"
+        }
+      }
+    }
+  },
+  "wake-of-gods.creatures:arcticSharpshooter": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "rangedAnimation": "hle/burst38",
+          "rangedSound": "COLDRING"
+        }
+      }
+    }
+  },
+  "wake-of-gods.creatures:lavaSharpshooter": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "rangedAnimation": "hle/burst39",
+          "rangedSound": "FELMDFND"
+        }
+      }
+    }
+  },
+  "wake-of-gods.creatures:santaGremlin": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "meleeAnimation": "hle/burst40",
+          "meleeSound": "FIREBLST"
+        }
+      }
+    }
+  },
+  "wake-of-gods.creatures:wogSorceress": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "rangedAnimation": "hle/burst41",
+          "rangedSound": "ESULSHOT",
+          "meleeAnimation": "hle/burst42"
+        }
+      }
+    }
+  },
+  "wake-of-gods.creatures:werewolf": {
+    "abilities": {
+      "hleLandingEffect": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "hit-landing-effects:hleLandingEffect",
+        "val": 0,
+        "hidden": true,
+        "addInfo": {
+          "meleeAnimation": "hle/burst43"
+        }
+      }
+    }
+  }
+}

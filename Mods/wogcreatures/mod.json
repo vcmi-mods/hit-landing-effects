@@ -1,0 +1,19 @@
+{
+  "name": "WoG - Creatures",
+  "description": "Adds cosmetic hit animations and sounds to selected WoG creatures.",
+  "modType": "Compatibility",
+  "author": [
+    "JackSlater",
+    "raistlin9963",
+    "Dalion",
+    "Archer"
+  ],
+  "version": "0.0.8",
+  "keepDisabled": true,
+  "depends": [
+    "wake-of-gods.creatures"
+  ],
+  "creatures": [
+    "config/hle/wogcreatures.json"
+  ]
+}

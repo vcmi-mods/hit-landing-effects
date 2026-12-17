@@ -1,0 +1,29 @@
+{
+  "hleLandingEffect": {
+    "implements": "battleEvent",
+    "script": "battleEvent/hle/landingEffect",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "properties": {
+        "meleeAnimation": {
+          "type": "string"
+        },
+        "meleeSound": {
+          "type": "string"
+        },
+        "rangedAnimation": {
+          "type": "string"
+        },
+        "rangedSound": {
+          "type": "string"
+        },
+        "siegeTower": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": ""
+  }
+}

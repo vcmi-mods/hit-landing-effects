@@ -1,0 +1,33 @@
+{
+  "name": "Hit Landing Effects",
+  "description": "Adds custom hit animations and sounds to melee and ranged attacks of selected creatures and siege towers, without changing combat rules. Includes optional WoG support and a reusable effects library for modders.",
+  "version": "0.0.8",
+  "author": [
+    "JackSlater",
+    "raistlin9963",
+    "Dalion",
+    "Archer"
+  ],
+  "contact": "http://wforum.heroes35.net/showthread.php?tid=7213",
+  "modType": "Graphical",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "keepDisabled": true,
+  "conflicts": [
+    "hit-landing-effects-sla-test",
+    "hit-landing-effects-sync-test"
+  ],
+  "creatures": [
+    "config/hle/creatures.json"
+  ],
+  "scripts": [
+    "config/hle/scripts.json"
+  ],
+  "changelog": {
+    "0.0.8": [
+      "Fixed the Dragon Fly creature identifier for VCMI 1.8.",
+      "Replaced zero-sized DEF frames with transparent 1x1 frames, preserving animation timing."
+    ]
+  }
+}
